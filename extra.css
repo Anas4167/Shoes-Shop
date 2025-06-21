@@ -1,0 +1,38 @@
+.left img{
+    width: 400px;
+    
+}
+.hospital{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 100px;
+    
+    
+}
+.right h1{
+    font-size: 2.5em;
+    color: navy;
+    
+}
+.right p{
+    color: rgb(101, 101, 101);
+    font-style: italic;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-top: 20px;
+
+}
+button{
+    padding: 5px 15px;
+    margin-top: 50px;
+    color: white;
+    background-color: navy;
+    font-size: 1em;
+    border-radius: 5px;
+    
+}
+i{
+    color: navy;
+    font-size: 1.7em;
+    padding-left: 10px;
+    
+}

@@ -1,0 +1,414 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    background-color: blue;
+    color: white;
+    padding: 10px 30px;
+
+}
+.header ul{
+    display: flex;
+    gap: 30px;
+    font-size: 1.4em;
+    padding-top: 15px;
+    font-weight: 600px;
+
+}
+.header ul li{
+    list-style: none;
+    cursor: pointer;
+}
+.header ul li i{
+    font-size: 0.7em;
+}
+.info{
+    font-size: 12px;
+}
+#tel{
+    font-weight: bolder;
+    padding-left: 45px;
+}
+.header ul li:hover i{
+    transform: rotate(180deg);
+    cursor: pointer;
+}
+.sub-menu{
+    display: none;
+}
+ul li:hover .sub-menu{
+    display: block;
+    position: absolute;
+    background-color:white;
+    color: black;
+    width: 120px;
+    top: 75px;
+    padding: 10px;
+    line-height: 30px;
+}
+.hero{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(to top, rgba(0,0,0,0.4), rgba(0,0,0,0.4) ), url(https://www.ansonika.com/allaia/img/banner_1.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    color: white;
+
+}
+.hero h1{
+    padding-top: 150px;
+    font-size: 3em;
+}
+.hero button{
+    padding: 10px 40px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    background-color: blue;
+    margin-top: 30px;
+}
+/* }sectionthree */
+
+.box img{
+    width: 350px;
+
+}
+.box{
+    width: 350px;
+    height: 233px;
+    margin-top: 5px;
+    position: relative;
+}
+.bg-color{
+    background: linear-gradient(to bottom, rgba(0,0,0,0.4), rgba(0,0,0,0.4));
+    width: 350px;
+    height: 233px;
+    position: absolute;
+    top: 0;
+}
+.box h1{
+    position: absolute;
+    top: 60px;
+    left: 40px;
+    color: white;
+}
+.box button{
+    display: none;
+}
+.box:hover button{
+    display: block;
+    position: absolute;
+    top: 150px;
+    left: 110px;
+    background-color: blue;
+    color: white;
+    font-size: 1em;
+    padding: 10px 20px;
+    border: none;
+    
+}
+.box button:hover{
+    background-color: orange;
+    color: black;
+}
+.box:hover img{
+    transform: scale(0.98);
+}
+.box:hover .bg-color{
+    width: 343px;
+    height: 225px;
+    position: absolute;
+    top: 2px;
+    left: 3px;
+}
+.container{
+    display: flex;
+    justify-content: space-around;
+}
+.product{
+    position: relative;
+    width: 300px;
+}
+.product img{
+    width: 300px;
+}
+.product-icon{
+    display: none;
+}
+.product-icon i{
+    background-color: white;
+    padding: 10px;
+    font-size: 1.2em;
+}
+.product:hover .product-icon{
+    display: block;
+    position: absolute;
+    top: 0;
+    right: 10px;
+}
+.product img:hover{
+    transform: scalex(-1);
+}
+.time{
+    background-color: red;
+    font-size: 0.6em;
+    color: white;
+    width: 180px;
+    border-top-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+    position: absolute;
+    top: 240px;
+    left: 50px;
+    text-align: center;
+}
+.ft-price{
+    margin-left: 60px;
+}
+.ft-price i{
+    color: orange;
+
+}
+del{
+    color: gray;
+    font-size: 0.8em;
+}
+.ft-price h1{
+    font-size: 1.2em;
+}
+.KABO{
+    display: flex;
+    justify-content: space-around;
+}
+.shoes{
+    text-align: center;
+    position: relative;
+    padding-top:20px ;
+    padding-bottom: 50px;
+}
+.shoes h1{
+    font-size: 4em;
+    opacity: 0.1;
+    
+}
+.shoes h2{
+    font-size: 2.2em;
+    position: absolute;
+    top: 35px;
+    left: 43%;
+}
+.shoes p{
+    font-size: 1.5em;
+}
+.section-four{
+    background:linear-gradient(to top, rgba(0,0,0,0.9), rgba(0,0,0,0.4) ), url(844303a5e9bd74606b7f25acb03bcb4f.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    height: 300px;
+    padding-left: 60px;
+    color: white;
+    padding-top: 120px;
+    margin-top: 50px;
+}
+.section-four h1{
+    font-size: 2.4em;
+    font-weight: 700;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.section-four p{
+    font-size: 1.4em;
+    padding-top: 10px;
+}
+.shop h2{
+    font-size: 2em;
+}
+.shop{
+    display: flex;
+    gap: 30px;
+    padding-top: 36px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.section-four button{
+    padding: 10px 30px;
+    color: white;
+    background-color: blue;
+    border: none;
+    border-radius: 5px;
+}
+.shop del{
+    font-size: 0.6em;
+}
+.section-four button:hover{
+   background-color: orange;
+   color: black;
+}
+.section-five{
+    padding: 50px 0;
+    margin: 50px 0;
+    background-color: rgb(243, 242, 242);
+    
+}
+.section-five img{
+    padding-left: 20px;
+    width: 180px;
+}
+
+.left-blog{
+    display: flex;
+    gap: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.latest{
+     position: relative;
+
+}
+.latest img{
+    width: 200px;
+    height: 160px;
+}
+.latest img:hover{
+    transform: scale(0.95);
+}
+.latest span{
+    font-weight: 900;
+    font-size: 1.2em;
+}
+.left-blog:hover h1{
+    color: blue;
+}
+.latest p{
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: rgb(255, 181, 43);
+    padding: 7px 15px;
+    color: white;
+    font-size: 1em;
+
+    
+}
+#name{
+    font-size: 0.9em;
+    color: gray;
+    padding-top: 13px;
+
+}
+.paragr h1{
+    font-size: 1.1em;
+    padding-top: 2px;
+
+}
+.paragr h1:hover{
+    color: blue;
+
+}
+.paragr p{
+    font-size: 0.9em;
+    padding-top: 17px;
+    line-height: 27px;
+    color: rgb(72, 71, 71);
+}
+.blog{
+    display: flex;
+    justify-content: space-around;
+}
+.KABO2{
+    display: flex;
+    justify-content: space-around;
+}
+.KABO2 img:hover{
+    transform: scale(1.01);
+}
+.KABO3{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+
+.footer1{
+    background-color:rgb(34, 34, 66);
+    color: white;
+    margin-top: 20px;
+    height: 350px;
+    padding-top: 30px;
+}
+.footer{
+    display: flex;
+    gap: 50px;
+    padding: 0 60px;
+}
+
+.link{
+    padding-left: 50px;
+}
+.link h1{
+    font-size: 25px;
+}
+.link ul{
+    list-style: none;
+    padding-left: 20px;
+    padding-top: 20px;
+}
+.link ul li{
+    padding-top: 5px;
+}
+
+.Categories{
+    padding-left: 20px;
+}
+.Categories h1{
+    font-size: 25px;
+}
+.Categories ul{
+    list-style: none;
+    padding-left: 20px;
+    padding-top: 10px;
+}
+.Categories ul li{
+    padding-top: 5px;
+}
+.contact{
+    font-size: 15px;
+    padding-bottom: 15px;
+    padding-left: 50px;
+
+}
+.contact h1{
+    font-size: 25px;
+}
+.contact p{
+    padding-top: 15px;
+}
+
+.keep{
+    padding-left: 50px;
+}
+.keep h1{
+    font-size: 25px;
+    padding-bottom: 10px;
+}
+.email{
+    position: relative;
+}
+.email input{
+    width: 200px;
+    height: 30px;
+    background-color: rgb(51, 51, 84);
+    border: none;
+    outline: none;
+    position: absolute;
+}
+.email button{
+    position: absolute;
+    width: 50px;
+    height: 30px;
+    margin-left: 153px;
+    background-color:blue;
+    border: none;
+}

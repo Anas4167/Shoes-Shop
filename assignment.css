@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 35px;
+}
+.header img{
+    width: 80px;
+}
+.main{
+    display: flex;
+    align-items: center;
+}
+.lists ul{
+    padding-right: 100px ;
+    display: flex;
+    gap: 30px;
+}
+ul li{
+    list-style: none;
+    
+}
+.btn button{
+    padding: 8px 15px;
+    margin-right: 20px;
+    background-color: orange;
+    color: whitesmoke;
+    border: none;
+    border-radius: 10px;
+}
+
+.sectionTwo{
+    display: flex;
+    justify-content: space-evenly;
+    background-image: url(ffd5be1cc741fc2ea4396c76e3110ea6.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 95%;
+    height: 80vh;
+    margin-top: 35px;
+    overflow: hidden;
+    
+    
+}
+.left{
+    width: 450px;
+    color: white;
+}
+.left h1{
+    font-size: 3.3em;
+    line-height: 65px;
+    margin-top: 70px;
+
+}
+.left p{
+    margin-top: 20px;
+    font-weight: 600;
+}
+.right{
+    width: 350px;
+    height: 380px;
+    margin-top: 50px;
+    border-radius: 20px;
+    background-color: white;
+}
+.right h1{
+   font-size: 1.5em;
+   padding-top: 20px;
+   font-weight: 700;
+   padding-left: 30px;
+}
+.right p{
+    padding-left: 30px;
+}
+.right form{
+    padding-top: 20px;
+    padding-left: 30px;
+
+}
+.location input{
+    border: none;
+    border-collapse: collapse;
+    background-color: rgb(246, 242, 242);
+    border-radius: 7px;
+    width: 250px;
+    height: 40px;
+}
+.checking{
+    display: flex;
+    gap: 50px;
+}
+.check-in input{
+    width: 100px;
+    height: 40px;
+    border: none;
+    border-collapse:collapse;
+    background-color: rgb(246, 242, 242);
+    border-radius: 7px;
+    outline: none;
+
+}
+.check-out input{
+    width: 100px;
+    height: 40px;
+    border: none;
+    border-collapse: collapse;
+    background-color: rgb(246, 242, 242);
+    border-radius: 7px;
+    outline: none;
+
+}
+#but{
+    padding: 12px 80px;
+    margin-top: 50px;
+    border: none;
+    background-color: orange;
+    color: white;
+    font-size: 1.1em;
+    border-radius: 10px;
+}
+
+
+
